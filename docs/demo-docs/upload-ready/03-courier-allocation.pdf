@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Length 2207 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+14 TL
+(# Courier Allocation Rules and SLA Management) Tj T*
+() Tj T*
+(> *Fictional training content for demo purposes only. Not an official company) Tj T*
+(policy.*) Tj T*
+() Tj T*
+(## 1. Dynamic Courier Allocation Engine) Tj T*
+(Choosing the right logistics partner for each shipment balances delivery speed,) Tj T*
+(pin-code reach, and shipping cost per kilogram. The allocation engine evaluates) Tj T*
+(carrier scorecards updated every Monday morning across metro, Tier-2, and Tier-3) Tj T*
+(lanes.) Tj T*
+() Tj T*
+(Orders above Rs. 2,000 ship with priority couriers. Priority carriers receive) Tj T*
+(automated manifest routing and air-linehaul preference so high-value parcels spend) Tj T*
+(less time at intermediate sorting hubs.) Tj T*
+() Tj T*
+(## 2. Weight Slabs and Volumetric Billing) Tj T*
+(Warehouse dispatch teams must weigh and measure every packed carton before) Tj T*
+(printing the shipping label. Carriers bill on whichever is higher between **dead) Tj T*
+(weight** and **volumetric weight** \(`Length Breadth Height in cm / 5000`\). Using) Tj T*
+(oversized boxes for lightweight items causes unnecessary volumetric surcharges and) Tj T*
+(triggers billing discrepancies during monthly freight audits.) Tj T*
+() Tj T*
+(## 3. Dispatch Cutoffs and Breach Prevention) Tj T*
+(- **Same-Day Cutoff:** Orders confirmed before 2:00 PM must be packed and marked) Tj T*
+(Ready-to-Ship by 4:30 PM.) Tj T*
+(- **Pickup Window:** Scheduled carrier pickup vans arrive between 5:00 PM and 7:30) Tj T*
+(PM; drivers must scan the manifest sheet before leaving the dock.) Tj T*
+(- **Escalation Rule:** If a pickup van fails to arrive by 7:00 PM, the warehouse) Tj T*
+(lead logs a missed-pickup ticket and requests a backup partner allocation for the) Tj T*
+(following morning.) Tj T*
+() Tj T*
+(## 4. Lane Performance Monitoring) Tj T*
+(Operations analysts track First-Attempt Delivery Rate \(FADR\), pickup SLA) Tj T*
+(adherence, and transit damage frequency per courier partner. Any carrier whose) Tj T*
+(FADR drops below 82% in a zone for two consecutive weeks is automatically) Tj T*
+(throttled to 20% volume share until root-cause corrective actions are verified.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000136 00000 n 
+0000002395 00000 n 
+0000002521 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+2570
+%%EOF

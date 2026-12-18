@@ -55,3 +55,5 @@
 - **2026-12-18 (2):** Moved `SPEC.md` → `docs/SPEC.md`, fixed spec/architecture discrepancies, completed Slice 1.
 - **2026-12-18 (3):** Implemented Slices 2–7 and passed full `npm run verify` (33/33 tests).
 - **2026-12-18 (4):** Configured gitignored `.env`, added `MONGODB_DB_NAME` support, switched Drive import to `googleapis/build/src/apis/drive/index.js`, warmed MiniLM, created Atlas vector index `chunk_embedding_idx`, seeded initial users, verified Gemini/MongoDB/MiniLM live smoke tests, verified production `dist/server.js` endpoints, and re-passed `npm run verify`.
+- **2026-12-18 (5):** Generated 4 upload-ready PDFs in `docs/demo-docs/upload-ready/` and verified text extraction with `pdf-parse`.
+- **2026-12-18 (6):** Configured multi-service `vercel.json` (`client` Vite + `server` Express) and added serverless entrypoint `server/src/index.ts` (lazy MongoDB connect, exports default Express app). Pending user confirmation on Vercel Services vs Render backend.
