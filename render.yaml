@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: acevector-lms
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build && npm run warm-model
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_OPTIONS
+        value: --max-old-space-size=256
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: TRANSFORMERS_CACHE
+        value: ./.model-cache
+      - key: SYNC_INTERVAL_MIN
+        value: "10"
+      - key: MONGODB_DB_NAME
+        value: peoplepulse
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_B64
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

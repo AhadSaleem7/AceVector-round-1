@@ -1,0 +1,51 @@
+{
+  "name": "@acevector/server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsup src/server.ts --format esm --clean --external @huggingface/transformers --external googleapis --external pdf-parse --external mongoose --external express --external pino --external bcryptjs --external jsonwebtoken --external cors --external helmet --external express-rate-limit --external node-cron --external dotenv --external @google/genai",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:smoke": "tsx scripts/smoke.ts",
+    "seed": "tsx scripts/seed.ts",
+    "seed:demo": "tsx scripts/seedDemo.ts",
+    "warm-model": "tsx scripts/warmModel.ts",
+    "create-vector-index": "tsx scripts/createVectorIndex.ts"
+  },
+  "dependencies": {
+    "@acevector/shared": "1.0.0",
+    "@google/genai": "^3.11.1",
+    "@huggingface/transformers": "^4.3.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "googleapis": "^191.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "node-cron": "^4.6.0",
+    "pdf-parse": "^2.4.5",
+    "pino": "^9.6.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/node": "^22.13.10",
+    "@types/node-cron": "^3.0.11",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/supertest": "^6.0.2",
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
