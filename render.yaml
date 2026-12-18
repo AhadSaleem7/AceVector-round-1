@@ -3,7 +3,7 @@ services:
     name: acevector-lms
     runtime: node
     plan: free
-    buildCommand: npm ci --include=dev && npm run build && npm run warm-model
+    buildCommand: rm -f package-lock.json && npm install --include=dev && npm run build && npm run warm-model
     startCommand: npm start
     healthCheckPath: /healthz
     envVars:

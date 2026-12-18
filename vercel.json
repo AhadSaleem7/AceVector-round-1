@@ -1,4 +1,5 @@
 {
+  "installCommand": "rm -f package-lock.json && npm install",
   "buildCommand": "npm run build -w shared && npm run build -w client",
   "outputDirectory": "client/dist",
   "rewrites": [
